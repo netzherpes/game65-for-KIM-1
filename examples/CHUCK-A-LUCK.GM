@@ -1,0 +1,33 @@
+10' by Michael Tanoff
+20' in 'More BASIC Computer Games', ed. David Ahl
+100 /// .=20 "CHUCK-A-LUCK" //
+140 "CHOOSE A NUMBER FROM 1 TO 6. I WILL ROLL 3 DICE." /
+150 "IF YOUR NUMBER MATCHES 1 DIE, I PAY OFF EVEN MONEY." /
+160 "TWO DICE, 2:1    3 DICE, 3:1" /
+165 "IF YOU CAN WIN $5000, YOU WILL CLEAN ME OUT." //
+170 M=500
+180 ;=M>=5000 #=430
+185 "YOU HAVE $" ?=M ". MAKE A BET." /
+190 B=?
+200 ;=B>M #=410
+230 "CHOOSE A NUMBER" N=?
+250 ;=N>0 ;=N<7 #=270
+260 "CHEATER!!!!!" / #=230
+270 "ROLLING . " I=1,5 J=1,500 @=J+1 ". " @=I+1 /
+280 A='6 ?=A "   " D='6 ?=D "   " C='6 ?=C /
+290 T=0
+300 ;=A=N T=T+1
+310 ;=D=N T=T+1
+320 ;=C=N T=T+1
+330 "YOU'VE MATCHED " ?=T " TIME" ;=T=1 #=340
+335 "S"
+340 "." / ;=T=0 "YOU LOSE $" ?=B "." M=M-B / ;=M<=0 #=420
+350 ;=T=0 #=180
+360 #=370+(T*10)
+380 "YOU'VE WON $" ?=B "." M=M+B / #=180
+390 "YOU'VE WON $" ?=B*2 "." M=M+(2*B) / #=180
+400 "YOU'VE WON $" ?=B*3 "." M=M+(3*B) / #=180
+410 "I DON'T TAKE IOUs !!!!" / #=180
+420 "YOU'RE BUSTED, CHUMP! GET OUTTA HERE!" / #=-1
+430 "YOU DONE CLEANED ME OUT - THE DICE ARE YOURS." /
+440 #=-1
