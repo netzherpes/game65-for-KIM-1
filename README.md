@@ -17,6 +17,7 @@ Then Dave found the PET version, the AppleII version, did a decompile and got it
 
 ##Usage
 
+```
 COMMANDS:
 
 BASIC		GAME		EXAMPLE		MEANING
@@ -104,6 +105,7 @@ Indirect 2-byte variables: variable-name(n)  e.g.  A(3), B(J+2)
 Indirect 1-byte variables: variable-name:n)  e.g.   C:3), Z:-2)
   The 1 byte at the address given by (the variable's value + n).
 
+```
 -----
 
 Have fun !
