@@ -15,7 +15,7 @@ There's not a lot of information on the net about a 50 year old forgotten progra
 And as so often Dave Hassler found a 6800 version, found the original article and used google translate to get a climps of whats it all about: The language is quiet similar to VTL (very tiny language) but a lot faster.
 Then Dave found the PET version, the AppleII version, did a decompile and got it running on his homebrew 6502 computer.
 
-##Usage
+## Usage
 
 ```
 COMMANDS:
