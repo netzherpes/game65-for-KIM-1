@@ -1,6 +1,6 @@
-# game65-for-KIM-1
+# game65 for KIM-1
 ## GAME (General Algorithmic Micro Expression) a lost programming language from 1978. 
-### a VLT like programming language for the KIM-1 computer.
+### a VTL like programming language for the KIM-1 computer.
 ![titlepic](https://netzherpes.de:443/content/images/20261206112447-gm65.png)
 
 
