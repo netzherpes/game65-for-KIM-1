@@ -18,19 +18,8 @@ Then Dave found the PET version, the AppleII version, did a decompile and got it
 Load the provided files to adress $2000
 
 Start entering the program with line numbers,
-example:
-```
-10 "GUESS THE NUMBER" /
-20 N=RND(100)+1
-30 "YOUR GUESS? " G=?
-40 ;=G=N #=80
-50 ;=G<N "TOO LOW" /
-60 ;=G>N "TOO HIGH" /
-70 #=30
-80 "CORRECT!" /
-90 #=-1
-```
 run the program with `#=1`
+
 ```
 COMMANDS:
 
