@@ -111,6 +111,9 @@ Indirect 1-byte variables: variable-name:n)  e.g.   C:3), Z:-2)
 ```
 -----
 
+update: in the PET version of GAME the $ command works like GET in the MSBASIC4 (if no key is pressed the input value is 0) and in a the 6800 version $ works like GET on the KIM (waiting for user input).
+You find a switch in the sourcecode where you can decide yourself which version you want. The "get like PET" version does not work in an emulator, so the provided compiled files are the working ones.
+
 Have fun !
 
 webdoc
